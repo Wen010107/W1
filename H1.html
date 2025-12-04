@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>勤益資管系介紹</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: "Noto Sans TC", sans-serif;
+        }
+        .hero {
+            background: url('1.jpg') center/cover no-repeat;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+        }
+
+        .hero .overlay {
+            position: absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background-color: rgba(0,0,0,0.4);
+        }
+
+        .hero .text-center {
+            position: relative;
+            z-index: 1;
+        }
+
+        .feature-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .faculty-card img {
+            height: 180px;
+            width: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin: 0 auto;
+        }
+
+        .activity img {
+            height: 200px;
+            object-fit: cover;
+        }
+        footer {
+            background-color: #222;
+            color: #fff;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 導覽列 -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">勤益資管系</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+  <li class="nav-item"><a class="nav-link" href="H1.html">首頁</a></li> 
+    <li class="nav-item"><a class="nav-link" href="H1.html#about">關於我們</a></li>
+  <li class="nav-item"><a class="nav-link" href="courses.html">課程精選</a></li>
+  <li class="nav-item"><a class="nav-link" href="faculty.html">師資介紹</a></li>
+  <li class="nav-item"><a class="nav-link" href="H1.html#activities">最新活動</a></li>
+  <li class="nav-item"><a class="nav-link" href="#contact">聯絡我們</a></li>
+</ul>
+
+       
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Banner -->
+<section class="hero position-relative">
+    <div class="overlay"></div>
+    <div class="text-center position-relative z-1">
+        <h1 class="display-4 fw-bold" style="color:#FFD700;">歡迎來到勤益資管系</h1>
+        <p class="lead">培養資訊管理專業人才，邁向數位未來</p>
+        <a href="#about" class="btn btn-lg btn-light mt-3">了解更多</a>
+    </div>
+</section>
+
+<!-- 關於我們 -->
+<section id="about" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">關於我們</h2>
+        <p class="text-center">勤益資訊管理系致力於培養學生在資訊技術與管理能力上兼具的專業人才。我們提供多元課程、實務專題及產學合作機會，讓學生擁有競爭力與創新能力。</p>
+    </div>
+    <div class="text-center mt-3">
+        <a class="btn btn-outline-primary" data-bs-toggle="collapse" href="#moreAbout">
+            查看更多介紹
+        </a>
+    </div>
+
+    <div class="collapse mt-3" id="moreAbout">
+        <div class="card card-body">
+            <h4>我們的教育理念</h4>
+            <p>資管系強調資訊技術與管理思維整合，讓學生具備跨領域能力。</p>
+
+            <h4 class="mt-3">核心能力</h4>
+            <ul>
+                <li>資料分析與決策能力</li>
+                <li>系統設計與程式邏輯</li>
+                <li>專案管理與團隊協作</li>
+            </ul>
+
+            <h4 class="mt-3">未來發展</h4>
+            <p>畢業生可進入科技業、金融業、資訊服務業等，擔任各類資訊與管理相關職務。</p>
+        </div>
+    </div>
+</section>
+
+<!-- 系所特色 -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">系所特色</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card feature-card">
+                    <img src="1-1.jpg" class="card-img-top" alt="課程專業">
+                    <div class="card-body">
+                        <h5 class="card-title">課程專業</h5>
+                        <p class="card-text">結合資訊科技與企業管理，提供完整專業課程。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card feature-card">
+                    <img src="1-2.jpg" class="card-img-top" alt="產學合作">
+                    <div class="card-body">
+                        <h5 class="card-title">產學合作</h5>
+                        <p class="card-text">與企業合作專題與實習，強化學生實務經驗。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card feature-card">
+                    <img src="1-3.jpg" class="card-img-top" alt="創新能力">
+                    <div class="card-body">
+                        <h5 class="card-title">創新能力</h5>
+                        <p class="card-text">鼓勵學生參加創新競賽與跨領域專案。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 課程精選 -->
+<section id="courses" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">課程精選</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="5.jpg" class="card-img-top" alt="程式設計">
+                    <div class="card-body">
+                        <h5 class="card-title">程式設計</h5>
+                        <p class="card-text">學習程式語言與軟體開發基礎，培養邏輯思維能力。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="6.jpg" class="card-img-top" alt="資料庫管理">
+                    <div class="card-body">
+                        <h5 class="card-title">資料庫管理</h5>
+                        <p class="card-text">掌握資料庫設計與管理，支援企業資訊系統需求。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="7.jpg" class="card-img-top" alt="網路安全">
+                    <div class="card-body">
+                        <h5 class="card-title">網路安全</h5>
+                        <p class="card-text">學習保護資訊系統，提升資安防護能力。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 師資介紹 -->
+<section id="faculty" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">師資介紹</h2>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="card faculty-card text-center">
+                    <img src="10.png" class="card-img-top" alt="老師A">
+                    <div class="card-body">
+                        <h5 class="card-title">張裕幸主任</h5>
+                        <p class="card-text">信箱：eric_chang@ncut.edu.tw</p>
+                        <p class="card-text">專長：互動程式設計、AR/VR、數據分析、AI機器學習、物聯網</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card faculty-card text-center">
+                    <img src="10-1.png" class="card-img-top" alt="老師B">
+                    <div class="card-body">
+                        <h5 class="card-title">張定原教授</h5>
+                        <p class="card-text">信箱：c07408@ncut.edu.tw</p>
+                        <p class="card-text">專長：管理資訊系統、企業資源規劃、專案管理、物聯網應用</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card faculty-card text-center">
+                    <img src="10-2.png" class="card-img-top" alt="老師C">
+                    <div class="card-body">
+                        <h5 class="card-title">黃淑賢助理教授</h5>
+                        <p class="card-text">信箱：sh.huang@ncut.edu.tw</p>
+                        <p class="card-text">專長：遊戲式學習、物聯網、STEAM教育</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card faculty-card text-center">
+                    <img src="10-3.jpg" class="card-img-top" alt="老師D">
+                    <div class="card-body">
+                        <h5 class="card-title">陳泓佑助理教授</h5>
+                        <p class="card-text">信箱：chenhy@ncut.edu.tw</p>
+                        <p class="card-text">專長：電子商務、科技使用者行為、量化研究、網路行銷</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 最新活動 -->
+<section id="activities" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">最新活動</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card activity">
+                    <img src="11.png" class="card-img-top" alt="活動A">
+                    <div class="card-body">
+                        <h5 class="card-title">資訊專題競賽</h5>
+                        <p class="card-text">學生參與校內外資訊專題競賽，展現創意與實力。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card activity">
+                    <img src="12.jpg" class="card-img-top" alt="活動B">
+                    <div class="card-body">
+                        <h5 class="card-title">企業參訪</h5>
+                        <p class="card-text">帶領學生參觀業界，學習實務經驗與產業趨勢。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card activity">
+                    <img src="13.jpg" class="card-img-top" alt="活動C">
+                    <div class="card-body">
+                        <h5 class="card-title">專題演講</h5>
+                        <p class="card-text">邀請業界專家分享資訊管理與科技趨勢。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 聯絡我們 -->
+<section id="contact" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">聯絡我們</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">姓名</label>
+                        <input type="text" class="form-control" id="name" placeholder="請輸入姓名">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">電子郵件</label>
+                        <input type="email" class="form-control" id="email" placeholder="請輸入 Email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">訊息</label>
+                        <textarea class="form-control" id="message" rows="4" placeholder="請輸入訊息"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">送出</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+    <div class="container">
+        <p>© 2025 國立勤益科技大學 資訊管理系 | 地址: 臺中市太平區坪林里中山路二段57號 | 電話: (04)23924505</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- 平滑滾動 JS -->
+<script>
+document.querySelectorAll('a.nav-link[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        target.scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+
+</body>
+</html>
